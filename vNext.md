@@ -35,15 +35,6 @@
 
   <h3>V3 Release Stream</h3>
 
-  <h4>3.6.0 (server-side)</h4>
-  <ul>
-    <li>Code Freeze: October 6, 2026</li>
-    <li>RC Build: October 7, 2026</li>
-    <li>Testing: October 7, 2026 - October 26, 2026</li>
-    <li>GA: October 27, 2026</li>
-    <li>System Demo: November 3, 2026</li>
-  </ul>
-
   <h4>3.7.0</h4>
   <ul>
     <li>Code Freeze: February 2, 2027</li>
@@ -56,14 +47,6 @@
   <h3>V2 Release Stream</h3>
 
   <h4>2.18.7</h4>
-  <ul>
-    <li>Code Freeze: November 10, 2026</li>
-    <li>RC Build: November 11, 2026</li>
-    <li>Testing: November 11, 2026 - November 23, 2026</li>
-    <li>GA: November 24, 2026</li>
-  </ul>
-
-  <h4>2.18.8</h4>
   <ul>
     <li>Code Freeze: February 23, 2027</li>
     <li>RC Build: February 24, 2027</li>
