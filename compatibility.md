@@ -148,9 +148,9 @@
         </tr>
         <tr>
           <td>21</td>
-          <td><span class="compat-nosupport">✗</span></td>
-          <td>&gt;= 3.3</td>
-          <td><span class="badge-community">Tested by Community Member</span></td>
+          <td>&gt;= 2.18.2</td>
+          <td>&gt;= 3.2</td>
+          <td><span class="badge-automated">Automated Testing by Community</span></td>
         </tr>
         <tr>
           <td>25</td>
@@ -169,14 +169,14 @@
         </tr>
         <tr>
           <td>22</td>
-          <td><span class="compat-nosupport">✗</span></td>
-          <td>&gt;= 3.0</td>
+          <td>&gt;= 2.18</td>
+          <td>&gt;= 3.1</td>
           <td><span class="badge-automated">Automated Testing by Community</span></td>
         </tr>
         <tr>
           <td>24</td>
           <td><span class="compat-nosupport">✗</span></td>
-          <td>&gt;= 3.3</td>
+          <td>&gt;= 3.6</td>
           <td><span class="badge-community">Tested by Community Member</span></td>
         </tr>
       </tbody>
