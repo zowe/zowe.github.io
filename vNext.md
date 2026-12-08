@@ -48,8 +48,8 @@
   <ul>
     <li>Code Freeze: February 2, 2027</li>
     <li>RC Build: February 3, 2027</li>
-    <li>Testing: February 3, 2027 - March 1, 2027</li>
-    <li>GA: March 2, 2027</li>
+    <li>Testing: February 3, 2027 - February 28, 2027</li>
+    <li>GA: March 1, 2027</li>
     <li>System Demo: March 9, 2027</li>
   </ul>
 
